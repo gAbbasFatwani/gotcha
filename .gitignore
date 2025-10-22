@@ -1,0 +1,81 @@
+# ==========================
+# Go build / modules
+# ==========================
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+*.test
+*.out
+*.log
+
+# Compiled object files, caches
+*.o
+*.a
+*.obj
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Go build cache and modules
+bin/
+vendor/
+*.exe~
+*.tmp
+go.sum
+
+# Ignore compiled Go binaries
+/myapp
+/main
+
+# ==========================
+# Config / Environment
+# ==========================
+.env
+.env.*
+.envrc
+*.local
+config.json
+*.sqlite
+
+# ==========================
+# IDE / Editor / OS files
+# ==========================
+# VSCode
+.vscode/
+.idea/
+
+# Mac / Linux / Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.nfs*
+
+# ==========================
+# Logs / temp / runtime
+# ==========================
+logs/
+*.log
+tmp/
+cache/
+*.pid
+*.seed
+
+# ==========================
+# Deployment / Build artifacts
+# ==========================
+dist/
+release/
+coverage.out
+
+# ==========================
+# Misc
+# ==========================
+*.bak
